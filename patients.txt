@@ -1,0 +1,2 @@
+patient_id,name,age,gender,contact,password,balance
+1,john,0,U,,sigmaboi,5000

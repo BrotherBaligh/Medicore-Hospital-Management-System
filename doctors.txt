@@ -1,0 +1,2 @@
+doctor_id,name,specialization,contact,password,fee
+1,mazhar,cardiologist,00000000000,sigma,400
